@@ -1,8 +1,14 @@
 ## Estratégias de Branches:
 
-A partir de 15/09, foi combinado que todas as branchs devem ter o nome de acordo com o nome das tasks no Jira. Exemplo:
+### Branches de Desenvolvimento:
 
-Uma task de código `BYTE-999`, chamada `Taskzinha de Back Bonitinha do LeLeco` teria sua branch chamada `BYTE-999-taskzinha-de-back-bonitinha-do-leleco`
+A partir de 15/09, foi combinado que todas as branches devem ter o nome de acordo com o nome das tasks no Jira. Exemplo:
+
+Uma task de código `BYTE-999`, chamada `Taskzinha de Back Bonitinha do LeLeco` 🐶 teria sua branch chamada `BYTE-999-taskzinha-de-back-bonitinha-do-leleco`.
+
+### Manutenção do README.md:
+
+A partir de 23/09, ficou definido que manutenções nos READMEs principais do projeto devem ser feitas na branch main. Para isso, é importante avisar os colegas que o arquivo está sendo alterado.
 
 ## Estratégias de Commits:
 
