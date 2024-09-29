@@ -8,6 +8,7 @@ O sistema será uma plataforma focada na análise de dados de recrutamento e sel
 - Métricas de eficiência no recrutamento (ex. tempo médio de contratação, taxa de retenção de novos funcionários).
 - Identificação de padrões e tendências para otimizar o processo de seleção.
 - Personalização de relatórios conforme as necessidades específicas dos gestores.
+
 A plataforma é voltada para RH e analistas gestores, sem funcionalidades de CRUD sobre os dados operacionais, exceto por permissões, dashboards e usuários.
 
 ## 2. Requisitos Funcionais
