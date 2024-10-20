@@ -5,4 +5,5 @@
 3. **US08:** Eu, como analista de RH, quero visualizar a pontuação de cada candidato por critério de avaliação, para cada vaga, para que eu possa avaliar objetivamente o desempenho dos candidatos e tomar decisões mais informadas no processo de contratação.
 
 # Burndown
-![burndown](https://github.com/user-attachments/assets/7e032e4c-36a3-466e-826a-c97b52d7533c)
+![burndown](https://github.com/user-attachments/assets/c2a6d23b-04ba-420c-83a4-d90242b15fbb)
+
