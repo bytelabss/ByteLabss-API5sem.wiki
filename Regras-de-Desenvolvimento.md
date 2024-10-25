@@ -102,6 +102,7 @@
   * `fix:` - Usado para alterações em códigos já existentes, com a finalidade de resolver um erro.
   * `test:` - Usado para indicar criação/alteração/remoção de código de testes.
   * `refactor:` - Usado quando há uma refatoração da estrutura do projeto, ou refatoração de código, se diferencia do fix por não alterar lógica/funcionamento da aplicação.
+  * `chore:` - Similar ao refactor, mas ao invés de estrutura de arquivos, é usado para alterações que influenciam construção, dependências e repositórios.
   * `docs:` - Usado quando há alterações em README, wiki, documentação ou backup do banco de dados.
   * `ci:` - Usado para indicar alterações nos arquivos de configuração de CI.
   * `misc:` - Use este type somente quando nenhum dos outros se aplicar ao seu commit.    
