@@ -15,17 +15,19 @@ A plataforma é voltada para RH e analistas gestores, sem funcionalidades de CRU
 
 **1. Dashboard Interativo em Tempo Real:** Fornecimento de uma visão geral das métricas principais como número de candidatos por vaga, status de processos seletivos, desempenho de recrutadores, etc. Isso permitirá que os usuários monitorem a eficácia dos processos.
 
-**2. Personalização de Relatórios:** Usuários poderão personalizar relatórios com filtros por Departamento, Tipo de Vaga e Localização.
+**2. Personalização de Dashboards:** Usuários poderão criar dashboards com filtros por Departamento, Tipo de Vaga e Localização.
 
-**3. Geração Automática de Relatórios:** Relatórios gerados automaticamente sobre indicadores-chave, como tempo de contratação, taxa de preenchimento de vagas e taxa de conversão de entrevistas em contratações. Exportação em PDF e Excel.
+**3. Personalização de Relatórios:** Usuários poderão personalizar relatórios com filtros por Departamento, Tipo de Vaga e Localização.
 
-**4. Controle de Acesso e Permissões:** Sistema de controle de acesso com diferentes níveis de permissão, garantindo que apenas usuários autorizados acessem dados sensíveis.
+**4. Geração Automática de Relatórios:** Relatórios gerados automaticamente sobre indicadores-chave, como tempo de contratação, taxa de preenchimento de vagas e taxa de conversão de entrevistas em contratações. Exportação em PDF e Excel.
 
-**5. Análises Predefinidas e Configuração de Alertas:** Configuração de KPIs e alertas automáticos para notificar os usuários quando certos limites forem ultrapassados.
+**5. Controle de Acesso e Permissões:** Sistema de controle de acesso com diferentes níveis de permissão, garantindo que apenas usuários autorizados acessem dados sensíveis.
 
-**6. Compartilhamento de Relatórios:** Facilidade de compartilhamento de dashboards e relatórios entre equipes.
+**6. Análises Predefinidas e Configuração de Alertas:** Configuração de KPIs e alertas automáticos para notificar os usuários quando certos limites forem ultrapassados.
 
-**7. Importação de Dados:** Importação de dados em formato Excel, permitindo a atualização periódica dos dados de recrutamento.
+**7. Compartilhamento de Relatórios:** Facilidade de compartilhamento de dashboards e relatórios entre equipes.
+
+**8. Importação de Dados:** Importação de dados em formato Excel, permitindo a atualização periódica dos dados de recrutamento.
 
 ## 3. Requisitos Não Funcionais
 
