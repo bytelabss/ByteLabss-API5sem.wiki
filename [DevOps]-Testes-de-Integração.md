@@ -14,7 +14,12 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
     * As classes de testes de integração devem ser criados no package: "fatec.bytelabss.api.testesIntegracao"
     * A nomenclatura das classes deve ser a seguinte: Nome do service que pretende-se testar + IntegrationTests
 
-<div align="center">
+     <div align="center">
+        <img src="https://github.com/user-attachments/assets/bd990339-4172-4b7f-a5fb-5b94f37bee83"/>
+     </div>
+ 
+    * Assinalar a classe com o @SpringBootTest e criar os métodos de teste assinalado com o @Test 
+
+    <div align="center">
         <img src="https://github.com/user-attachments/assets/bd990339-4172-4b7f-a5fb-5b94f37bee83"/>
     <div>
-
