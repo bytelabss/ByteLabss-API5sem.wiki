@@ -51,6 +51,8 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
     * Ao criar um novo teste de integração, antes de subir o PR devemos verificar se o repositório de versionamento com as tabelas e registros está corretamente configurado com os scripts de criação de tabelas novas e inserção de registros para rodar corretamente os testes de integração. 
 Link repositório de versionamento do banco de dados: https://github.com/bytelabss/database-API5/tree/main/migrations
 
+    * Para saber mais sobre o versionamento do banco acesse: https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Versionamento-de-Banco-de-Dados
+
 
 
 
