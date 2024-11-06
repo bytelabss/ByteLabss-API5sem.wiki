@@ -20,6 +20,26 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
  
     * Assinalar a classe com o @SpringBootTest e criar os métodos de teste assinalado com o @Test 
 
+    * Nomenclatura dos métodos de testes: "test" + Resumo da funcionalidade testada
+
     <div align="center">
-        <img src="https://github.com/user-attachments/assets/bd990339-4172-4b7f-a5fb-5b94f37bee83"/>
-    <div>
+        <img src="https://github.com/user-attachments/assets/92e52996-0313-4d60-ae62-2047f03b14b8"/>
+    </div>
+
+    * Injetar o service e chamar o método a ser testado
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/16773632-914e-4138-b3b2-caae0e51988f"/>
+    </div>
+
+    * Rodar os testes e verificar se passam
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/2042d7b9-367d-4ad5-b11e-8d9266058bfa"/>
+    </div>
+
+
+
+
+
+
