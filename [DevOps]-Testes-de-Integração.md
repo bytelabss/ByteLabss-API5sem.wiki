@@ -43,9 +43,14 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
     * Após a criação do teste de integração é necessário subir essa alteração para o repositório para ser versionado. 
     * O pipeline do CI roda todos os testes de integração criados e só autoriza o merge se todos os testes passarem
 
+
     <div align="center">
         <img src="https://github.com/user-attachments/assets/99e9fc53-9dcf-4494-885f-f5ac2d08080d"/>
     </div>
+
+    * Ao criar um novo teste de integração, antes de subir o PR devemos verificar se o repositório de versionamento com as tabelas e registros está corretamente configurado com os scripts de criação de tabelas novas e inserção de registros para rodar corretamente os testes de integração. 
+Link repositório de versionamento do banco de dados: https://github.com/bytelabss/database-API5/tree/main/migrations
+
 
 
 
