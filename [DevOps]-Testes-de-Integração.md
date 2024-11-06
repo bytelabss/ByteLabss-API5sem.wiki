@@ -41,6 +41,7 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
 
   * **Testes rodando no pipeline do CI** <br>
     * Após a criação do teste de integração é necessário subir essa alteração para o repositório para ser versionado. 
+    * Os testes rodam em todo novo PR aberto para a branch dev
     * O pipeline do CI roda todos os testes de integração criados e só autoriza o merge se todos os testes passarem
 
 
