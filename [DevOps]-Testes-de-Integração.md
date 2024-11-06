@@ -39,6 +39,16 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
     </div>
 
 
+  * **Testes rodando no pipeline do CI** <br>
+    * Após a criação do teste de integração é necessário subir essa alteração para o repositório para ser versionado. 
+    * O pipeline do CI roda todos os testes de integração criados e só autoriza o merge se todos os testes passarem
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/99e9fc53-9dcf-4494-885f-f5ac2d08080d"/>
+    </div>
+
+
+
 
 
 
