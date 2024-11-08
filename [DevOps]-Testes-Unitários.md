@@ -8,6 +8,8 @@ Os testes de unidade são executados após a fase de codificação no ciclo de v
 
 ## Backend
 
+JUnit: Foi utilizado pois permite organizar testes unitários de forma clara, criando classes e métodos de teste bem definidos para diferentes partes do código.
+
 # Execução dos Testes
 
 ## Cenários de Testes
@@ -36,7 +38,11 @@ De acordo com a estratégia de branches adotada, todos os testes unitários cria
 
 ### Nome da Branch
 
+`idTask-DescricaoTask`
+
 ### Mensagem do commit
+
+`test: adição de lógica e correção de teste`
 
 # Execuções
 
@@ -45,6 +51,10 @@ Antes de realizar o merge na branch main, é necessário executar os testes de u
 ### Frontend
 
 ### Backend
+
+`mvn clean install`
+
+`mvn test`
 
 O merge na branch main só deve ser realizado se todos os testes de unidade forem aprovados. Caso contrário, a mesclagem não deve ocorrer até que o código passe em todos os testes de unidade.
 
