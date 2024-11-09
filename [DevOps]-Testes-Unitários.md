@@ -6,6 +6,8 @@ Os testes de unidade são executados após a fase de codificação no ciclo de v
 
 ## Frontend
 
+Vitest: Foi utizado pois permite que os testes sejam recarregados rapidamente à medida que o código é alterado, acelerando o feedback enquanto escreve e ajusta testes e é desenvolvido especificamente para projetos que utilizam o Vite.
+
 ## Backend
 
 JUnit: Foi utilizado pois permite organizar testes unitários de forma clara, criando classes e métodos de teste bem definidos para diferentes partes do código.
@@ -50,6 +52,10 @@ Antes de realizar o merge na branch main, é necessário executar os testes de u
 
 ### Frontend
 
+`npm install`
+
+`npm run test:unit`
+
 ### Backend
 
 `mvn clean install`
@@ -60,9 +66,13 @@ O merge na branch main só deve ser realizado se todos os testes de unidade fore
 
 # Estrutura das Pastas
 
-### Frontend
+Os testes de unidade referentes ao frontend devem estar armazenados dentro de uma única pasta: ..\components\tests
 
-### Backend
+Os testes de unidade referentes ao backend devem estar armazenados dentro de uma única pasta: ..\api\testesUnitarios
+
+Os arquivos de teste referentes ao frontend devem possuir o prefixo referenciando o que está sendo testado e o sufixo e extensão test.js
+
+Os arquivos de teste referentes ao backend devem possuir o prefixo referenciando o que está sendo testado e o sufixo e extensão spec.java
 
 # Documentação Técnica de Testes Unitários no Backend
 
@@ -91,5 +101,3 @@ No processo de ETL (Extract, Transform, Load), a confiabilidade é fundamental. 
 ### 4. Validação dos Endpoints da API
 
 Os endpoints da API conectam o cliente ao servidor. Testes unitários garantem que esses pontos de contato funcionem corretamente, retornando dados esperados e lidando adequadamente com as entradas dos usuários.
-
-## Justificativa dos testes criados
