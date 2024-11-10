@@ -73,31 +73,3 @@ Os testes de unidade referentes ao backend devem estar armazenados dentro de uma
 Os arquivos de teste referentes ao frontend devem possuir o prefixo referenciando o que está sendo testado e o sufixo e extensão test.js
 
 Os arquivos de teste referentes ao backend devem possuir o prefixo referenciando o que está sendo testado e o sufixo e extensão spec.java
-
-# Documentação Técnica de Testes Unitários no Backend
-
-## Introdução
-
-Esta documentação tem como objetivo explicar a importância dos testes unitários criados para o backend do projeto. Ela destaca como esses testes contribuem para a integridade do código, para o processo de ETL e para o funcionamento correto dos endpoints da API. Os testes unitários são fundamentais no ciclo de desenvolvimento de software, pois garantem que cada componente do sistema funcione como esperado de forma isolada.
-
-## Importância dos Testes Unitários
-
-### 1. Garantia de Funcionalidade Isolada
-
-Testes unitários verificam o funcionamento de componentes específicos do sistema de forma isolada, essencial para identificar erros em unidades específicas do código e facilitar a correção de bugs.
-
-### 2. Manutenção da Integridade do Código
-
-Ao validar cada unidade do código individualmente, os testes unitários ajudam a manter a integridade geral. Mudanças em uma parte do sistema podem ser rapidamente verificadas para assegurar que não impactem outras áreas, preservando o comportamento esperado.
-
-### 3. Confiabilidade no Processo de ETL
-
-No processo de ETL (Extract, Transform, Load), a confiabilidade é fundamental. Os testes unitários garantem o correto funcionamento de cada etapa:
-
-* Extração (Extract): Verifica se os dados são extraídos corretamente de diferentes fontes.
-* Transformação (Transform): Assegura que os dados sejam transformados corretamente de acordo com as regras de negócio.
-* Carregamento (Load): Garante que os dados transformados sejam carregados corretamente no banco de dados.
-
-### 4. Validação dos Endpoints da API
-
-Os endpoints da API conectam o cliente ao servidor. Testes unitários garantem que esses pontos de contato funcionem corretamente, retornando dados esperados e lidando adequadamente com as entradas dos usuários.
