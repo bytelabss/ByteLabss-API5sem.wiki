@@ -4,10 +4,10 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
 
 ## BackEnd
 * **Framework utilizado:** JUnit
-* **Quem deve criar os testes de integração:**  A implementação dos testes de integração deve ser, idealmente, responsabilidade do próprio desenvolvedor que criou a rotina ou módulo que será testado. Isso se deve a uma série de razões.
-1. O desenvolvedor que implementa a rotina tem o conhecimento mais profundo sobre o funcionamento interno do código, suas dependências e o comportamento esperado.
+* **Quem deve criar os testes de integração:**  A implementação dos testes de integração deve ser, idealmente, responsabilidade de um papel especifico dentro do time, o de tester. Isso se deve a uma série de razões.
+1. O tester tem um conhecimento mais profundo sobre o funcionamento interno do código, suas dependências e o comportamento esperado.
 2. O conhecimento detalhado permite que ele identifique de forma mais eficiente os pontos críticos de integração e os possíveis problemas que podem surgir quando o módulo interage com outras partes do sistema. 
-3. O desenvolvedor pode criar testes mais específicos e direcionados, que garantam que as funcionalidades estejam funcionando conforme o esperado.
+3. O tester pode criar testes mais específicos e direcionados, que garantam que as funcionalidades estejam funcionando conforme o esperado.
 
 * **Como criar os testes de integração:**
   * **Testes locais** <br>
