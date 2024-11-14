@@ -67,6 +67,37 @@ Link repositório de versionamento do banco de dados: https://github.com/bytelab
 
     * Para saber mais sobre o versionamento do banco acesse: https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Versionamento-de-Banco-de-Dados
 
+## Front end
+* **Framework utilizado:** Vitest
+
+* **Como criar os testes de integração:**
+  * **Testes locais** <br>
+    * As classes de testes de integração devem ser criados no package: "src/components/__tests__"
+    * A nomenclatura das classes deve ser a seguinte: prefixo com uma descrição .tests.js
+
+     <div align="center">
+        <img src="https://github.com/user-attachments/assets/63544c30-cf27-4467-8d22-c5fe9deb74c9"/>
+     </div>
+ 
+    * As classes de testes devem ter uma descrição do que estão testando
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/82e66178-393e-476c-89d9-079b06d77a84"/>
+    </div>
+
+    * Os testes devem testar ao menos duas unidades de código diferentes, como no exemplo abaixo em que testamos a chamada da função fetchData quando a rotina de ordenação é chamada na tabela do front end
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/c8487495-0fae-456e-8f25-3b5324bf14d6"/>
+    </div>
+
+    * Rodar os testes e verificar se passam com o comando npx vitest run
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/5efe532f-4a9f-4599-bcd3-b240b0097b85"/>
+    </div>
+
+
 
 
 
