@@ -4,13 +4,13 @@ A finalidade do processo de QA (Quality Assurance, ou Garantia de Qualidade), no
 
 # Qual foi a abordagem da equipe?
 
+Foram abordadas diversas tecnicas de garantia e controle de qualidade durante o desenvolvimento desse projeto. Essas adoções seram bem abordados no decorrer desse texto e em suas páginas específicas.
+
+Para garantir a consistência do código produzido pela equipe adotamos tecnicas de análise estática de código, continus integration (CI), rastreio de requisito e convencionamento de commits e rastreio de requisitos.
+
 Para garantirmos a consistência do produto final, adotamos duas camadas diferentes de testes antes de realizamos o processo de deploy, sendo essas camadas testes unitários e testes de integração
 
-# Camadas de teste
-
-Umas das etapas mais importantes do processo de garantia de quailidade, quando falamos do código funte de uma aplicação, é a implementação de diversas camadas de teste.
-
-No processo de QA, os testes unitários e os testes de integração desempenham papéis específicos e complementares para garantir a qualidade do software
+# Análise estática de código
 
 ## Testes Unitários
 Objetivo: Verificar o funcionamento correto de componentes individuais, como funções, métodos ou módulos. Os testes unitários focam nas menores partes do sistema, testando-as isoladamente.
