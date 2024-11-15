@@ -1,4 +1,4 @@
-# Documentação de CI para o Projeto Back-End (Spring Boot)
+# Documentação de CI  
 
 Este documento explica a estratégia de pipelines de integração contínua (CI) configurada para o projeto back-end em Spring Boot. O CI é dividido por arquivos YAML específicos para cada branch, permitindo controle e otimização nas diferentes etapas de testes e builds de acordo com o propósito de cada branch.
 
