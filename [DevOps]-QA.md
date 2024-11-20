@@ -6,7 +6,7 @@ A finalidade do processo de QA (Quality Assurance, ou Garantia de Qualidade), no
 
 Foram abordadas diversas tecnicas de garantia e controle de qualidade durante o desenvolvimento desse projeto. Essas adoções seram bem abordados no decorrer desse texto e em suas páginas específicas.
 
-Para garantir a consistência do código produzido pela equipe adotamos tecnicas de análise estática de código, continus integration (CI), rastreio de requisito e convencionamento de commits e rastreio de requisitos.
+Para garantir a consistência do código produzido pela equipe adotamos tecnicas de análise estática de código, continus integration (CI), rastreio de requisito e estabelecemos regras de desenvolvimentoo.
 
 Para garantirmos a consistência do produto final, adotamos duas camadas diferentes de testes antes de realizamos o processo de deploy, sendo essas camadas testes unitários e testes de integração
 
@@ -17,3 +17,15 @@ Objetivo: Verificar o funcionamento correto de componentes individuais, como fun
 
 ## Testes de Integração
 Objetivo: Verificar a interação entre diferentes módulos ou unidades de código, garantindo que eles funcionem corretamente quando integrados.
+
+# Continus Integration
+Foi elaborada e implementada uma abordagem de CI para cada um dos repositórios que compem esse projeto, mais detalhes podem ser vistos na [wiki de CI](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-CI)
+
+# Requirements Tracking
+Elaboramos uma bordagem de rastreio de requisitos para podermos ter o controle sobre como nossas modificações no código fonte afetavam os requisitos levantados pelo cliente, e para obter mais detalhes sobre essa estrategia, pode ser consultar a [wiki de Requirements Tracking](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Requirements-Tracking)
+
+# Regras de Desenvolvimento
+Estabelecemos padrões de desenvolvimento para orientar os desenvolvedore da equipe no decorrer do projeto, afim de termos uma padronização dos 
+
+## convencionamento de commits
+
