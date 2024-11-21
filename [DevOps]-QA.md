@@ -25,7 +25,11 @@ Foi elaborada e implementada uma abordagem de CI para cada um dos repositórios 
 Elaboramos uma bordagem de rastreio de requisitos para podermos ter o controle sobre como nossas modificações no código fonte afetavam os requisitos levantados pelo cliente, e para obter mais detalhes sobre essa estrategia, pode ser consultar a [wiki de Requirements Tracking](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Requirements-Tracking)
 
 # Regras de Desenvolvimento
-Estabelecemos padrões de desenvolvimento para orientar os desenvolvedore da equipe no decorrer do projeto, afim de termos uma padronização dos 
+Estabelecemos padrões de desenvolvimento para orientar os desenvolvedore da equipe no decorrer do projeto, afim de termos uma padronização das implementações que foram feitas no decorrer do projeto. 
 
 ## convencionamento de commits
+Os commits no projeto deveram seguiro padrão `{Tipo}:{mensagem}` conforme mostrado no exemplo a seguir
 
+Um commit para uma mudança onde foi feita a implementação do e um get de usuário teria aproximadamente o seguinte modelo:
+<br>
+  `feat: get de usuarios`
