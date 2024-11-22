@@ -1,55 +1,56 @@
 # Documentação de CI  
 
-Este documento explica a estratégia de pipelines de integração contínua (CI) configurada para o projeto tanto back-end quanto para o front-end. O CI é dividido por arquivos YAML específicos para cada branch, permitindo controle e otimização nas diferentes etapas de testes e builds de acordo com o propósito de cada branch.
-
----
-
-## Estrutura de Arquivos de CI
-
-Cada branch possui seu próprio arquivo YAML na pasta `.github/workflows/`, configurado para rodar apenas os testes e processos necessários para aquela etapa do fluxo de desenvolvimento. A divisão de arquivos facilita a manutenção e evita execuções desnecessárias.
-
-### Arquivos YAML
-
-- `ci-teste.yml` – Pipeline para a branch `teste`.
-- `ci-byte.yml` – Pipeline para branches `byte-*`.
-- `ci-dev.yml` – Pipeline para a branch `dev`.
-- `ci-hotfix.yml` – Pipeline para branches `hotfix-*`.
-- `ci-main.yml` – Pipeline para a branch `main`.
+Este documento explica a estratégia de pipelines de integração contínua (CI) configurada para o projeto tanto back-end quanto para o front-end. O CI é dividido por arquivos YAML específicos para cada etapa, permitindo controle e otimização de testes e builds de acordo com o propósito de cada etapa.
 
 ---
 
 ## Descrição dos Pipelines para Cada Branch
 
-### `ci-teste.yml`
-Executa na branch `teste`:
-- Compilação do projeto.
-- Testes unitários.
-- Testes de integração para validação antes de promover o código para `dev`.
+### **`ci-feat.yml`**
+Executa nas branches `feat/*` (funcionalidades em desenvolvimento):
+- Compilação do projeto
+- Testes unitários
 
-### `ci-byte.yml`
-Executa nas branches `byte-*`:
-- Compilação do projeto.
-- Testes unitários.
+**Objetivo**: Validar o código de novas funcionalidades antes da integração na branch `dev`.
 
-### `ci-dev.yml`
-Executa na branch `dev`:
-- Compilação do projeto.
-- Testes unitários.
-- Testes de integração completos para validação de novas features e fixes.
+---
 
-### `ci-hotfix.yml`
-Executa nas branches `hotfix-*`:
-- Compilação do projeto.
-- Testes unitários e de integração para assegurar que correções não afetem funcionalidades.
+### **`ci-feat-to-dev.yml`**
+Executa quando há um merge da branch `feat/*` para `dev`:
+- Compilação do projeto
+- Testes unitários
 
-### `ci-main.yml`
-Executa na branch `main`:
-- Compilação final do projeto.
-- Deploy automatizado.
-- Testes unitários e de integração completos, garantindo que o código esteja pronto para produção.
+**Objetivo**: Garantir que a funcionalidade desenvolvida na `feat/*` seja validada e integrada corretamente com a branch `dev`.
+
+---
+
+### **`ci-dev-to-teste.yml`**
+Executa quando há um merge da branch `dev` para `teste`:
+- Compilação do projeto
+- Testes unitários
+- Teste de integração subindo banco para testes
+
+**Objetivo**: Garantir que a branch de integração (`dev`) esteja pronta para ser validada em ambiente de testes.
+
+---
+
+### **`ci-teste-to-main.yml`**
+Executa quando há um merge da branch `teste` para `main`:
+- Compilação final do projeto
+
+**Objetivo**: Validar que o código esteja pronto para produção após passar pelos testes finais. Este pipeline realiza o deploy do código na produção.
 
 ---
 
 ## Motivo para a Divisão dos Arquivos
 
-Cada arquivo YAML é configurado para rodar em uma branch específica, evitando que etapas de CI desnecessárias sejam executadas em branches que não precisam de determinadas verificações. Esta abordagem aumenta a eficiência do pipeline e facilita a manutenção e leitura dos workflows para cada etapa do ciclo de desenvolvimento.
+A divisão do CI em arquivos específicos para cada branch permite que as etapas do pipeline sejam adaptadas ao estágio do desenvolvimento. Isso aumenta a eficiência e facilita a manutenção dos processos de CI, garantindo que apenas as verificações necessárias sejam realizadas em cada fase.
+
+- **`feat/*`**: Apenas testes unitários para validar novas funcionalidades.
+- **`dev`**: Testes unitários para garantir o funcionamento.
+- **`teste`**: Testes finais para garantir que o código está pronto para produção.
+- **`main`**: Pipeline de deploy final.
+
+---
+
+Essa estrutura modular do CI torna o processo de integração contínua mais organizado, eficiente e específico para cada fase do desenvolvimento.
