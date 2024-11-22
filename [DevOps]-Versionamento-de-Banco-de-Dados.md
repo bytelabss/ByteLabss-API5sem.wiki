@@ -110,17 +110,17 @@ Para configurar o Flyway no projeto, foram seguidos os seguintes passos:
 
 # Comando úteis do Flyway
 
-- `mvn flyway:info`: Exibe informações sobre os scripts de migração que foram executados e os que ainda estão pendentes.
+- `mvn flyway:info -Pproduction` ou `mvn flyway:info -Ptest`: Exibe informações sobre os scripts de migração que foram executados e os que ainda estão pendentes.
 
-- `mvn flyway:migrate`: Executa os scripts de migração que ainda estão pendentes.
+- `mvn flyway:migrate -Pproduction` ou `mvn flyway:migrate -Ptest`: Executa os scripts de migração que ainda estão pendentes.
 
-- `mvn flyway:repair`: Corrige a tabela `flyway_schema_history` caso ela esteja corrompida.
+- `mvn flyway:repair -Pproduction` ou `mvn flyway:repair -Ptest`: Corrige a tabela `flyway_schema_history` caso ela esteja corrompida.
 
-- `mvn flyway:clean`: Remove todos os objetos do banco de dados criados pelo Flyway.
+- `mvn flyway:clean -Pproduction` ou `mvn flyway:clean -Ptest`: Remove todos os objetos do banco de dados criados pelo Flyway.
 
-- `mvn flyway:validate`: Valida os scripts de migração em busca de erros.
+- `mvn flyway:validate -Pproduction` ou `mvn flyway:validate -Ptest`: Valida os scripts de migração em busca de erros.
 
-- `mvn flyway:baseline`: Cria uma linha de base para o banco de dados existente. Isso é útil quando o banco de dados já existe e não possui a tabela `flyway_schema_history`.
+- `mvn flyway:baseline -Pproduction` ou `mvn flyway:baseline -Ptest`: Cria uma linha de base para o banco de dados existente. Isso é útil quando o banco de dados já existe e não possui a tabela `flyway_schema_history`.
 
 Para mais informações sobre os comandos do Flyway, consulte a [documentação oficial](https://documentation.red-gate.com/fd/maven-goal-184127408.html)
 
@@ -128,5 +128,51 @@ Para mais informações sobre os comandos do Flyway, consulte a [documentação 
 
 1. Clone o repositório [backend-spring-API5](https://github.com/bytelabss/backend-spring-API5);
 2. Execute o comando `git submodule update --init` para clonar o repositório de scripts de migração;
-3. Execute o comando `mvn clean install` para compilar os scripts de migração;
-4. Execute o projeto Java para que o Flyway execute os scripts de migração automaticamente: `mvn spring-boot:run`.
+
+## Banco de dados de Produção
+1. Execute o comando `mvn clean install` para compilar os scripts de migração;
+2. Execute o projeto Java para que o Flyway execute os scripts de migração automaticamente: `mvn spring-boot:run -Pproduction` ou `mvn spring-boot:run`.
+
+## Banco de dados de Teste
+1. Execute o comando `mvn clean install` para compilar os scripts de migração;
+2. Execute o projeto Java para que o Flyway execute os scripts de migração automaticamente: `mvn spring-boot:run -Ptest`.
+
+# Padrão de nomenclatura dos scripts de migração
+
+Os scripts de migração devem seguir o seguinte padrão de nomenclatura:
+
+- Para criar uma nova tabela: `V<VERSION>__Create_table_<TABLE_NAME>.sql`
+- Para inserir registros em uma tabela: `V<VERSION>__Insert_into_<TABLE_NAME>.sql`
+- Para adicionar uma nova coluna: `V<VERSION>__Add_column_<COLUMN_NAME>_to_<TABLE_NAME>.sql`
+- Para remover uma coluna: `V<VERSION>__Remove_column_<COLUMN_NAME>_from_<TABLE_NAME>.sql`
+- Para adicionar uma nova chave estrangeira: `V<VERSION>__Add_foreign_key_<FOREIGN_KEY_NAME>_to_<TABLE_NAME>.sql`
+- Para criação de cargas de teste: `V<VERSION>__Test_load_<TABLE_NAME>.sql`
+
+# Como registrar e recuperar versões de scripts de migração
+
+## Registrar versões de scripts de migração
+
+Para registrar pontos importantes no histórico de migração, considerando que os scripts de migração estão no repositório [database-API5](https://github.com/bytelabss/database-API5), basta criar uma nova tag no repositório de scripts de migração.
+
+Por exemplo, para registrar a versão final da sprint 1, basta criar uma nova tag no repositório [database-API5](https://github.com/bytelabss/database-API5) com `git tag -a sprint1 -m "Sprint 1 finalizada"` e `git push --tags`.
+
+## Recuperar versões de scripts de migração
+
+Para recuperar versões específicas de scripts de migração, basta fazer o checkout da tag correspondente no repositório [backend-spring-API5](https://github.com/bytelabss/backend-spring-API5). 
+
+```
+cd src/main/resources/db/migration/migrations
+git checkout sprint1
+cd ../../../../..
+mvn clean install
+mvn spring-boot:run
+```
+Se precisar subir as alterações de volta para o repositório do backend, basta apontar ele para essa tag e fazer o push.
+
+```
+git add src/main/resources/db/migration/migrations
+git commit -m "Apontando para a tag sprint1"
+git push
+```
+
+
