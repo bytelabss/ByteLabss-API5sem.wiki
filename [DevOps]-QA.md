@@ -24,7 +24,9 @@ Foi elaborada e implementada uma abordagem de CI para cada um dos repositórios 
 Nossa abordagem de CI visa rodar toda a bateria de testes do projeto de forma controlada, para assim garantirmos a consistencia o projeto, além disso, nossa pipeline também integra os processos de compilação e deploy, para garantir a coesão do produto final.
 
 # Requirements Tracking
-Elaboramos uma bordagem de rastreio de requisitos para podermos ter o controle sobre como nossas modificações no código fonte afetavam os requisitos levantados pelo cliente, e para obter mais detalhes sobre essa estrategia, pode ser consultar a [wiki de Requirements Tracking](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Requirements-Tracking)
+Elaboramos uma bordagem de rastreio de requisitos para podermos ter o controle sobre como nossas modificações no código fonte afetavam os requisitos levantados pelo cliente, e para obter mais detalhes sobre essa estrategia, pode ser consultar a [wiki de Requirements Tracking](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Requirements-Tracking).
+
+Os requisitos podem ser localizados tanto no GitHub quanto no Jira por meio das tags quer referenciam cada um dos requisitos, por exemplo, um requisito qualquer de tag "ABC" pode ter os commits que afetam esse requisito localizados a parte de uma pesquesa pela tag, nesse caso, "ABC".
 
 # Regras de Desenvolvimento
 Estabelecemos padrões de desenvolvimento para orientar os desenvolvedore da equipe no decorrer do projeto, afim de termos uma padronização das implementações que foram feitas no decorrer do projeto. 
