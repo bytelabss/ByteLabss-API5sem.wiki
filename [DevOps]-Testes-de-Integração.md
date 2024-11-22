@@ -4,26 +4,26 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
 
 ## BackEnd
 * **Framework utilizado:** JUnit
-* **Quem deve criar os testes de integração:**  A implementação dos testes de integração deve ser, idealmente, responsabilidade do próprio desenvolvedor que criou a rotina ou módulo que será testado. Isso se deve a uma série de razões.
-1. O desenvolvedor que implementa a rotina tem o conhecimento mais profundo sobre o funcionamento interno do código, suas dependências e o comportamento esperado.
+* **Quem deve criar os testes de integração:**  A implementação dos testes de integração deve ser, idealmente, responsabilidade de um papel especifico dentro do time, o de tester. Isso se deve a uma série de razões.
+1. O tester tem um conhecimento mais profundo sobre o funcionamento interno do código, suas dependências e o comportamento esperado.
 2. O conhecimento detalhado permite que ele identifique de forma mais eficiente os pontos críticos de integração e os possíveis problemas que podem surgir quando o módulo interage com outras partes do sistema. 
-3. O desenvolvedor pode criar testes mais específicos e direcionados, que garantam que as funcionalidades estejam funcionando conforme o esperado.
+3. O tester pode criar testes mais específicos e direcionados, que garantam que as funcionalidades estejam funcionando conforme o esperado.
 
 * **Como criar os testes de integração:**
   * **Testes locais** <br>
     * As classes de testes de integração devem ser criados no package: "fatec.bytelabss.api.testesIntegracao"
-    * A nomenclatura das classes deve ser a seguinte: Nome do service que pretende-se testar + IntegrationTests
+    * A nomenclatura das classes deve ser a seguinte: prefixo com uma descrição + IntegrationTests
 
      <div align="center">
-        <img src="https://github.com/user-attachments/assets/bd990339-4172-4b7f-a5fb-5b94f37bee83"/>
+        <img src="https://github.com/user-attachments/assets/2c916d03-dd50-4dac-af0d-0d9ff1d90854"/>
      </div>
  
-    * Assinalar a classe com o @SpringBootTest e criar os métodos de teste assinalado com o @Test 
+    * Assinalar a classe com o @SpringBootTest e @ActiveProfiles("test") para utilização dos properties de teste e criar os métodos de teste assinalado com o @Test 
 
     * Nomenclatura dos métodos de testes: "test" + Resumo da funcionalidade testada
 
     <div align="center">
-        <img src="https://github.com/user-attachments/assets/92e52996-0313-4d60-ae62-2047f03b14b8"/>
+        <img src="https://github.com/user-attachments/assets/98b9664b-b455-458f-92b4-2eeb19b00849"/>
     </div>
 
     * Injetar o service e chamar o método a ser testado
@@ -36,6 +36,19 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
 
     <div align="center">
         <img src="https://github.com/user-attachments/assets/2042d7b9-367d-4ad5-b11e-8d9266058bfa"/>
+    </div>
+
+
+    * O arquivo properties utilizado nos testes é o seguinte:
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/d131fee3-5ec1-4a57-95f9-ab0c7dc8167a"/>
+    </div>
+
+    * Os arquivos de migration necessários para rodar os testes ficam no seguinte caminho:
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/7abfcf2d-aea6-4434-835d-594c855b37cd"/>
     </div>
 
 
@@ -53,6 +66,37 @@ Os testes de integração são uma parte fundamental no processo de desenvolvime
 Link repositório de versionamento do banco de dados: https://github.com/bytelabss/database-API5/tree/main/migrations
 
     * Para saber mais sobre o versionamento do banco acesse: https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Versionamento-de-Banco-de-Dados
+
+## Front end
+* **Framework utilizado:** Vitest
+
+* **Como criar os testes de integração:**
+  * **Testes locais** <br>
+    * As classes de testes de integração devem ser criados no package: "src/components/__tests__"
+    * A nomenclatura das classes deve ser a seguinte: prefixo com uma descrição .tests.js
+
+     <div align="center">
+        <img src="https://github.com/user-attachments/assets/63544c30-cf27-4467-8d22-c5fe9deb74c9"/>
+     </div>
+ 
+    * As classes de testes devem ter uma descrição do que estão testando
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/82e66178-393e-476c-89d9-079b06d77a84"/>
+    </div>
+
+    * Os testes devem testar ao menos duas unidades de código diferentes, como no exemplo abaixo em que testamos a chamada da função fetchData quando a rotina de ordenação é chamada na tabela do front end
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/c8487495-0fae-456e-8f25-3b5324bf14d6"/>
+    </div>
+
+    * Rodar os testes e verificar se passam com o comando npx vitest run
+
+    <div align="center">
+        <img src="https://github.com/user-attachments/assets/5efe532f-4a9f-4599-bcd3-b240b0097b85"/>
+    </div>
+
 
 
 

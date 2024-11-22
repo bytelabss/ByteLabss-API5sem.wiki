@@ -73,3 +73,11 @@ Os testes de unidade referentes ao backend devem estar armazenados dentro de uma
 Os arquivos de teste referentes ao frontend devem possuir o prefixo referenciando o que está sendo testado e o sufixo e extensão test.js
 
 Os arquivos de teste referentes ao backend devem possuir o prefixo referenciando o que está sendo testado e o sufixo e extensão spec.java
+
+### Frontend
+
+![Estrutura Frontend](https://github.com/nicursino/img/blob/main/pasta_front.png)
+
+### Backend
+
+![Estrutura Backend](https://github.com/nicursino/img/blob/main/pasta_back.png)
