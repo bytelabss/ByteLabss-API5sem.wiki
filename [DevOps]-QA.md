@@ -19,7 +19,9 @@ Objetivo: Verificar o funcionamento correto de componentes individuais, como fun
 Objetivo: Verificar a interação entre diferentes módulos ou unidades de código, garantindo que eles funcionem corretamente quando integrados.
 
 # Continus Integration
-Foi elaborada e implementada uma abordagem de CI para cada um dos repositórios que compem esse projeto, mais detalhes podem ser vistos na [wiki de CI](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-CI)
+Foi elaborada e implementada uma abordagem de CI para cada um dos repositórios que compem esse projeto, mais detalhes podem ser vistos na [wiki de CI](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-CI).
+
+Nossa abordagem de CI visa rodar toda a bateria de testes do projeto de forma controlada, para assim garantirmos a consistencia o projeto, além disso, nossa pipeline também integra os processos de compilação e deploy, para garantir a coesão do produto final.
 
 # Requirements Tracking
 Elaboramos uma bordagem de rastreio de requisitos para podermos ter o controle sobre como nossas modificações no código fonte afetavam os requisitos levantados pelo cliente, e para obter mais detalhes sobre essa estrategia, pode ser consultar a [wiki de Requirements Tracking](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Requirements-Tracking)
