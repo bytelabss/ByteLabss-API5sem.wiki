@@ -12,21 +12,18 @@ Para garantirmos a consistência do produto final, adotamos duas camadas diferen
 
 # Análise estática de código
 
-## Testes Unitários
+## Code coverage
+
+Code coverage (ou cobertura de código) é uma métrica usada no desenvolvimento de software para medir a quantidade de código fonte que é executada durante os testes automatizados. Ela indica a eficácia dos testes em verificar o comportamento do código.
+
+![WhatsApp Image 2024-11-22 at 20 34 44](https://github.com/user-attachments/assets/ec633e02-cc2a-4e8b-83e1-bd4b8468a4b2)
+
+
+### Testes Unitários
 Objetivo: Verificar o funcionamento correto de componentes individuais, como funções, métodos ou módulos. Os testes unitários focam nas menores partes do sistema, testando-as isoladamente.
 
-## Testes de Integração
+### Testes de Integração
 Objetivo: Verificar a interação entre diferentes módulos ou unidades de código, garantindo que eles funcionem corretamente quando integrados.
-
-# Continus Integration
-Foi elaborada e implementada uma abordagem de CI para cada um dos repositórios que compem esse projeto, mais detalhes podem ser vistos na [wiki de CI](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-CI).
-
-Nossa abordagem de CI visa rodar toda a bateria de testes do projeto de forma controlada, para assim garantirmos a consistencia o projeto, além disso, nossa pipeline também integra os processos de compilação e deploy, para garantir a coesão do produto final.
-
-# Requirements Tracking
-Elaboramos uma bordagem de rastreio de requisitos para podermos ter o controle sobre como nossas modificações no código fonte afetavam os requisitos levantados pelo cliente, e para obter mais detalhes sobre essa estrategia, pode ser consultar a [wiki de Requirements Tracking](https://github.com/bytelabss/ByteLabss-API5sem/wiki/%5BDevOps%5D-Requirements-Tracking).
-
-Os requisitos podem ser localizados tanto no GitHub quanto no Jira por meio das tags quer referenciam cada um dos requisitos, por exemplo, um requisito qualquer de tag "ABC" pode ter os commits que afetam esse requisito localizados a parte de uma pesquesa pela tag, nesse caso, "ABC".
 
 # Regras de Desenvolvimento
 Estabelecemos padrões de desenvolvimento para orientar os desenvolvedore da equipe no decorrer do projeto, afim de termos uma padronização das implementações que foram feitas no decorrer do projeto. 
