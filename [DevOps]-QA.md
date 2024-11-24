@@ -22,11 +22,15 @@ Vale resaltar que nem 100% do código precisa ser executado para que termos um r
 
 ![WhatsApp Image 2024-11-22 at 20 34 44](https://github.com/user-attachments/assets/ec633e02-cc2a-4e8b-83e1-bd4b8468a4b2)
 
+<details>
+
 ### Testes Unitários
 Objetivo: Verificar o funcionamento correto de componentes individuais, como funções, métodos ou módulos. Os testes unitários focam nas menores partes do sistema, testando-as isoladamente.
 
 ### Testes de Integração
 Objetivo: Verificar a interação entre diferentes módulos ou unidades de código, garantindo que eles funcionem corretamente quando integrados.
+
+</details>
 
 ## Test approval ratio (TAR)
 TAR é uma métrica usada no desenvolvimento de software, especialmente em testes, para medir a eficiência dos testes em identificar problemas no sistema. Ele representa a relação entre a quantidade de testes que passaram (ou foram aprovados) em relação ao total de testes executados.
