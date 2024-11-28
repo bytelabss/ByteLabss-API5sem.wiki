@@ -75,6 +75,34 @@ Para configurar o Flyway no projeto, foram seguidos os seguintes passos:
             </configuration>
         </plugin>
     </build>
+    <profiles>
+        <profile>
+        <!-- Perfil de produção -->
+            <id>production</id>
+            <properties>
+                <spring.profiles.active>production</spring.profiles.active>
+                <flyway.url>jdbc:mysql://localhost:3306/dataviz_bytelabss</flyway.url>
+                <flyway.user>userapp</flyway.user>
+                <flyway.password>admin123</flyway.password>
+                <flyway.locations>classpath:/db/migration/migrations/commons</flyway.locations>
+            </properties>
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+        </profile>
+
+        <!-- Perfil de teste -->
+        <profile>
+            <id>test</id>
+            <properties>
+                <spring.profiles.active>test</spring.profiles.active>
+                <flyway.url>jdbc:mysql://localhost:3307/test_db</flyway.url>
+                <flyway.user>userapp</flyway.user>
+                <flyway.password>admin123</flyway.password>
+                <flyway.locations>classpath:/db/migration/migrations,classpath:/db/migration/migrations/commons</flyway.locations>
+            </properties>
+        </profile>
+    </profiles>
 ```
 </details>
 
@@ -107,6 +135,12 @@ Para configurar o Flyway no projeto, foram seguidos os seguintes passos:
     </ul>
 </details>
 
+# Perfis dentro do Flyway
+
+Foram criados alguns perfis dentro do Flyway: `production` e `test`, com possibilidade da criação de mais inúmeros. Eles foram criados com o intuito da separação dos scripts de teste de carga dos scripts de criação das tabelas para produção. Na prática, essa separação foi feita dentro do `pom.xml` e dentro do repositório [database-API5](https://github.com/bytelabss/database-API5):
+
+- Pasta `migrations`: arquivos que vão rodar somente no perfil test
+- Pasta `commons`: arquivos que vão rodar no perfil production e no perfil test
 
 # Comando úteis do Flyway
 
@@ -141,12 +175,7 @@ Para mais informações sobre os comandos do Flyway, consulte a [documentação 
 
 Os scripts de migração devem seguir o seguinte padrão de nomenclatura:
 
-- Para criar uma nova tabela: `V<VERSION>__Create_table_<TABLE_NAME>.sql`
-- Para inserir registros em uma tabela: `V<VERSION>__Insert_into_<TABLE_NAME>.sql`
-- Para adicionar uma nova coluna: `V<VERSION>__Add_column_<COLUMN_NAME>_to_<TABLE_NAME>.sql`
-- Para remover uma coluna: `V<VERSION>__Remove_column_<COLUMN_NAME>_from_<TABLE_NAME>.sql`
-- Para adicionar uma nova chave estrangeira: `V<VERSION>__Add_foreign_key_<FOREIGN_KEY_NAME>_to_<TABLE_NAME>.sql`
-- Para criação de cargas de teste: `V<VERSION>__Test_load_<TABLE_NAME>.sql`
+`V{número da versão}__{ação que o arquivo está fazendo}_{nome da tabela}.sql`
 
 # Como registrar e recuperar versões de scripts de migração
 
