@@ -20,7 +20,12 @@ Code coverage (ou cobertura de código) é uma métrica usada no desenvolvimento
 
 Vale resaltar que nem 100% do código precisa ser executado para que termos um resultado satifatório nessa métrica, pois muitas vezes trechos como tratativas de erro e outras pequenas especifidades são menos importantes para garantirmos a eficiencia do código doque funções ou trechos que sejam diretamente ligados às regras de negócio do aplicação.
 
-![WhatsApp Image 2024-11-22 at 20 34 44](https://github.com/user-attachments/assets/ec633e02-cc2a-4e8b-83e1-bd4b8468a4b2)
+### Back-end
+![WhatsApp Image 2024-11-22 at 20 34 44](https://github.com/user-attachments/assets/ec633e02-cc2a-4e8b-83e1-bd4b8468a4b2) 
+
+### Front-end
+![Captura de tela 2024-11-28 200748](https://github.com/user-attachments/assets/ac07f50d-9d0a-41e6-9a5c-68c5fbe0bf17)
+
 
 <details>
 
