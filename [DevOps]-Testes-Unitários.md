@@ -36,6 +36,8 @@ Interações do Usuário
 
 # Desenvolvimento de um Teste de Unidade
 
+Os desenvolvedores responsáveis pelas tasks também são responsáveis pela criação e correção dos testes unitários. Isso garante que os testes estejam alinhados com os requisitos da task e validem corretamente a funcionalidade implementada.
+
 De acordo com a estratégia de branches adotada, todos os testes unitários criados devem seguir a nomenclatura estabelecida, assim como o padrão de mensagens de commit.
 
 ### Nome da Branch
