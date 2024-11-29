@@ -42,10 +42,30 @@ TAR é uma métrica usada no desenvolvimento de software, especialmente em teste
 
 Foi estabelecido que que 100% dos testes deveriam ser abrovados entre cada deply, para assim garantir a coesão do produto final, além disso, os Pull-Requests não deveriam ainfluenciar no TAR de outros drivers já implementados.
 
-# Anaçises da equipe
+# Análises da equipe
 
 ## Contribuições por Desenvolvedor
 
  Essa métrica pode ser utilizada para medir a quantia de entregas de cada membro da equipe ao longo do desenvolvimento do projeto, segue exemplo:
 
 ![image](https://github.com/user-attachments/assets/210a84c7-bc0f-4fdf-bc47-8b86513f820b)
+
+## Gestão das sprints
+
+O burndown é uma ferramenta utilizada em metodologias ágeis, como Scrum, para visualizar o progresso de um projeto ou sprint ao longo do tempo. Ele geralmente é representado como um gráfico, que mostra o quanto de trabalho ainda precisa ser concluído para alcançar o objetivo.
+
+Essa métrica pode auxiliar a equipe de qualidade e basear suas escolhas e onde focar seus esforçoes para tomar deciçoes qundo relacionado ao planejamento das sprints e das atividades da equipe.
+
+### Burndown
+
+Esse gráfico trás o exemplo de uma sprint bem planejada, onde pode-se ver que a equipe teve tempo suficiente durante o decorrer da sprint para poder trabalhar no desenvolvimento tanto de suas tasks quanto da implementação dos testes telacionadas a elas.
+
+![image](https://github.com/user-attachments/assets/2ed7f337-ee29-48d5-b584-2e7f58de200b)
+
+
+### Burndown não ok
+
+Já esse é o exemplo de um gráfico que mostra que o planejamento das atividades foi problemático e passou por mudanças.
+![371893358-3eb6fd4b-d2e0-499d-a6da-fbd63a167556](https://github.com/user-attachments/assets/f77cb4f9-22d7-44de-9558-88c6ae1a5b9e)
+
+
