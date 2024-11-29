@@ -193,7 +193,8 @@ Para recuperar versões específicas de scripts de migração, basta fazer o che
 cd src/main/resources/db/migration/migrations
 git checkout sprint1
 cd ../../../../..
-mvn clean install
+mvn flyway:clean
+mvn clean install -Ptest
 mvn spring-boot:run
 ```
 Se precisar subir as alterações de volta para o repositório do backend, basta apontar ele para essa tag e fazer o push.
