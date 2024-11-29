@@ -48,4 +48,4 @@ Foi estabelecido que que 100% dos testes deveriam ser abrovados entre cada deply
 
  Essa métrica pode ser utilizada para medir a quantia de entregas de cada membro da equipe ao longo do desenvolvimento do projeto, segue exemplo:
 
-![image](https://github.com/user-attachments/assets/ead60a57-9afb-4673-8ccd-2e324b39af8d)
+![image](https://github.com/user-attachments/assets/210a84c7-bc0f-4fdf-bc47-8b86513f820b)
