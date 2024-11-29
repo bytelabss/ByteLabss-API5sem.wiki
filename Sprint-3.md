@@ -5,3 +5,5 @@
 3. **US11:** Eu, como gerente de RH, quero poder criar e salvar consultas personalizadas na base de dados, para poder facilitar meu acesso
 
 # Burndown
+
+![Screenshot from 2024-11-11 21-53-41](https://github.com/user-attachments/assets/72029018-f4c7-40d3-be16-41d0901b24bd)
