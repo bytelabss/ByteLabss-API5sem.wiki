@@ -41,3 +41,11 @@ Objetivo: Verificar a interação entre diferentes módulos ou unidades de códi
 TAR é uma métrica usada no desenvolvimento de software, especialmente em testes, para medir a eficiência dos testes em identificar problemas no sistema. Ele representa a relação entre a quantidade de testes que passaram (ou foram aprovados) em relação ao total de testes executados.
 
 Foi estabelecido que que 100% dos testes deveriam ser abrovados entre cada deply, para assim garantir a coesão do produto final, além disso, os Pull-Requests não deveriam ainfluenciar no TAR de outros drivers já implementados.
+
+# Anaçises da equipe
+
+## Contribuições por Desenvolvedor
+
+ Essa métrica pode ser utilizada para medir a quantia de entregas de cada membro da equipe ao longo do desenvolvimento do projeto, segue exemplo:
+
+![image](https://github.com/user-attachments/assets/ead60a57-9afb-4673-8ccd-2e324b39af8d)
