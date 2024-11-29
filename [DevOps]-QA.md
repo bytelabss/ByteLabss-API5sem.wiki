@@ -24,7 +24,8 @@ Vale resaltar que nem 100% do código precisa ser executado para que termos um r
 ![WhatsApp Image 2024-11-22 at 20 34 44](https://github.com/user-attachments/assets/ec633e02-cc2a-4e8b-83e1-bd4b8468a4b2) 
 
 ### Front-end
-![Captura de tela 2024-11-28 200748](https://github.com/user-attachments/assets/ac07f50d-9d0a-41e6-9a5c-68c5fbe0bf17)
+![4dd49ab0-4bf4-4981-9872-499057dd6de9](https://github.com/user-attachments/assets/33ee4049-c5de-4c6d-a770-17075fe9eb29)
+
 
 
 <details>
