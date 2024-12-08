@@ -174,7 +174,7 @@ Para mais informações sobre os comandos do Flyway, consulte a [documentação 
 2. Execute o projeto Java para que o Flyway execute os scripts de migração automaticamente: `mvn spring-boot:run -Pproduction` ou `mvn spring-boot:run`.
 
 ## Banco de dados de Teste
-1. Execute o comando `mvn clean install` para compilar os scripts de migração;
+1. Execute o comando `mvn clean install -Dspring.profiles.active=test` (foi a única coisa que eu não consegui amarrar aos perfis) para compilar os scripts de migração;
 2. Execute o projeto Java para que o Flyway execute os scripts de migração automaticamente: `mvn spring-boot:run -Ptest`.
 
 # Padrão de nomenclatura dos scripts de migração
