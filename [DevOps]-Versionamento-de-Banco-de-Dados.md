@@ -1,3 +1,9 @@
+# O que é versionamento de banco de dados?
+
+<p align="justify">
+O versionamento de banco de dados é o processo de controlar e gerenciar as alterações no esquema do banco de dados ao longo do tempo. Ele permite que as alterações no banco de dados sejam rastreadas, documentadas e revertidas, se necessário. O versionamento de banco de dados é uma prática recomendada para garantir a consistência e a integridade dos dados, bem como facilitar a colaboração entre os membros da equipe de desenvolvimento.
+</p>
+
 # Escolha da ferramenta
 
 <p align="justify">
